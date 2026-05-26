@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Just Me Again</title>
+
+  <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Just Me Again">
+    <meta property="og:description" content="1인 가구를 위한 감정 기반 공간 큐레이션 웹사이트">
+    <meta property="og:image" content="./image/ogimg/jpg">
+    <meta property="og:url" content="https://justmeagain.dothome.co.kr/">
+
+    <!-- Twitter / Kakao Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Just Me Again">
+    <meta name="twitter:description" content="1인 가구를 위한 감정 기반 공간 큐레이션 웹사이트">
+    <meta name="twitter:image" content="./image/ogimg.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="./image/fabicon.ico" type="image/x-icon">
+  <link rel="icon" href="./image/fabicon_dark_mode.ico" type="image/x-icon" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="./image/shortcut.png">
+
+  <link rel="apple-touch-icon" href="./image/shortcut.png">
+
+  <!-- Reset CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <!-- Pretendard -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+
+  <!-- Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <div class="wrap">
+
+    <!-- Header -->
+    <header class="site-header bg-white border-bottom">
+      <div class="container-fluid px-5 py-4">
+
+        <div class="d-grid header-grid align-items-center">
+          <div class="d-flex align-items-center">
+            <p class="brand-message mb-0">For your quite moment</p>
+          </div>
+
+          <h1 class="logo mb-0 mx-auto">
+            <a href="./index.html">
+              <img src="./image/logo.svg" alt="Just Me Again 로고">
+            </a>
+          </h1>
+
+          <div></div>
+        </div>
+
+        <nav class="gnb mt-4" aria-label="주요 메뉴">
+          <ul class="d-flex justify-content-center align-items-center gap-5 list-unstyled mb-0">
+            <li><a href="#find" class="gnb-link">공간찾기</a></li>
+            <li><a href="#space" class="gnb-link">공간소개</a></li>
+            <li><a href="#saved" class="gnb-link">저장된 공간</a></li>
+            <li><a href="#mypage" class="gnb-link">내 페이지</a></li>
+          </ul>
+        </nav>
+
+        <div class="d-flex justify-content-end align-items-center gap-2 mt-3 header-util">
+          <a href="#login">log in</a>
+          <span>|</span>
+          <a href="#language">Languages</a>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Hero Swiper -->
+    <section class="hero" id="find">
+      <div class="swiper hero-swiper h-100" id="mainBannerSection">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 01 -->
+          <div class="swiper-slide hero-slide slide-01">
+            <div class="container h-100 position-relative">
+              <div class="hero-copy-wrap position-absolute start-0 d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-3">
+                  <h2 class="hero-title mb-0">
+                    온전히 ‘나’로<br>
+                    있을 수 있는 곳
+                  </h2>
+                  <p class="hero-desc mb-0">오늘의 감정과 상황에 맞는 공간을 추천받아보세요</p>
+                </div>
+
+                <a href="#recommend" class="main-btn d-flex justify-content-center align-items-center gap-3">
+                  공간찾기 시작하기
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 02 -->
+          <div class="swiper-slide hero-slide slide-02">
+            <div class="container h-100 position-relative">
+              <div class="hero-copy-wrap position-absolute start-0 d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-2">
+                  <h2 class="hero-title small-title mb-0">2026년 5월의 공간</h2>
+                  <p class="hero-place mb-0">연서의 정원</p>
+                </div>
+
+                <a href="#monthly" class="main-btn d-flex justify-content-center align-items-center gap-3">
+                  공간 보러가기
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 03 -->
+          <div class="swiper-slide hero-slide slide-03">
+            <div class="container h-100 position-relative">
+              <div class="hero-copy-wrap slide-03-copy position-absolute d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-1 text-end">
+                  <h3 class="hero-subtitle mb-3">소개하고 싶은</h3>
+                  <h2 class="hero-title mb-0">나만의 공간이 있다면?</h2>
+                </div>
+
+                <a href="#suggest" class="main-btn d-flex justify-content-center align-items-center gap-3 align-self-end">
+                  제보하기
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 04 -->
+          <div class="swiper-slide hero-slide slide-04">
+            <div class="container h-100 position-relative">
+              <div class="hero-copy-wrap position-absolute start-0 d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-3">
+                  <h2 class="hero-title mb-0">공간 사장님이라면?</h2>
+                  <p class="hero-desc mb-0">우리 가게를 Just Me Again,에 소개해보세요!</p>
+                </div>
+
+                <a href="#register" class="main-btn d-flex justify-content-center align-items-center gap-3">
+                  공간등록하러 가기
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination hero-pagination"></div>
+  
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
