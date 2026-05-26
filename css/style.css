@@ -736,3 +736,28 @@ img {
   font-weight: 400;
   color: var(--color-text-sub);
 }
+
+/* ===============================
+   Monthly Section
+================================ */
+
+.monthly-section {
+  background: var(--color-white);
+}
+
+.section-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-sub);
+}
+
+.monthly-video {
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  background: var(--color-black);
+}
+
+.monthly-video-file {
+  object-fit: cover;
+  display: block;
+}
