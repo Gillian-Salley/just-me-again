@@ -706,3 +706,33 @@ img {
 .mood-chip.active .mood-icon {
   opacity: 1;
 }
+
+/* ===============================
+   Slogan Section
+================================ */
+
+.slogan-section {
+  height: 260px;
+}
+
+.slogan-bg {
+  object-fit: cover;
+}
+
+.slogan-content {
+  z-index: 2;
+}
+
+.slogan-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 500;
+  color: var(--color-text-main);
+}
+
+.slogan-text {
+  font-size: clamp(13px, 2vw, 18px);
+  line-height: 1.7;
+  font-weight: 400;
+  color: var(--color-text-sub);
+}
