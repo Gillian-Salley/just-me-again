@@ -660,3 +660,49 @@ img {
   font-size: 15px;
   color: var(--color-text-sub);
 }
+
+/* ===============================
+   Mood Buttons
+================================ */
+
+.mood-chip-wrap {
+  max-width: 100%;
+}
+
+.mood-chip {
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-white);
+  color: var(--color-text-sub);
+  font-size: 14px;
+  font-weight: 400;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  white-space: nowrap;
+
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.mood-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  opacity: 0.75;
+  flex-shrink: 0;
+}
+
+.mood-chip:hover,
+.mood-chip.active {
+  border-color: var(--color-brown);
+  background: var(--color-brown);
+  color: var(--color-white);
+}
+
+.mood-chip:hover .mood-icon,
+.mood-chip.active .mood-icon {
+  opacity: 1;
+}
